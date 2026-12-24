@@ -58,14 +58,6 @@ based on dependencies and properties.
 ChatClient.Builder is injected into ChatService
 through its constructor.
 
-### Task 5: REST API
-
-Endpoint:
-
-GET http://localhost:8080/api/chat?message=Hello
-
-The endpoint returns the question and AI response.
-
 ## How to Run
 
 1. Install Java and Maven.
@@ -85,6 +77,5 @@ mvn spring-boot:run
 
 6. Test using Postman or curl.
 
-## Author
 
-Spring AI Lab Project
+
