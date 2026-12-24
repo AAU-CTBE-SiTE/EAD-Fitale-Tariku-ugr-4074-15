@@ -1,0 +1,31 @@
+
+package com.example.springai.controller;
+
+import com.example.springai.service.ChatService;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.Map;
+
+@RestController
+@RequestMapping("/api/chat")
+public class ChatController {
+
+    private final ChatService chatService;
+
+    // Constructor injection
+    public ChatController(ChatService chatService) {
+        this.chatService = chatService;
+    }
+
+    @GetMapping
+    public Map<String, String> chat(
+            @RequestParam String message) {
+
+        String response = chatService.chat(message);
+
+        return Map.of(
+                "question", message,
+                "answer", response
+        );
+    }
+}
